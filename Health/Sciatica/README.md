@@ -31,6 +31,8 @@
 1. Will Harlow – Over-Fifties Specialist Physio
    - [Sciatica In Seniors: How to Get Relief (& Mistakes to Avoid) (video) | 2023](https://www.youtube.com/watch?v=yCMKLAapauM)
    - [Seniors with Sciatica: 12 Strategies for Rapid Relief (video) | 2025](https://www.youtube.com/watch?v=d5_fpAZig6o)
+     * [7:45] 6 exercises
+     * [17:16] Glute stretch: If you have sciatica pain in one leg, he says that stretching the opposite glute often helps to relieve the pain
 
 1. Dr. Rowe - SpineCare Decompression and Chiropractic Center
    - [How to INSTANTLY Fix Pinched Nerve Pain in the Back and Leg (video) | 2024](https://www.youtube.com/watch?v=3Rp6-8wzjRo)
